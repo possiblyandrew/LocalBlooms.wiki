@@ -9,7 +9,7 @@ URL: http://bskybackend.bloomsky.com/devc/gettimeinfo2/
 * Response : application/json with two values ResponseValue (200 - likely the HTTP status code), and TS (Unix epoch timestamp)
 * Purpose: Called immediately following Storm base station Power-On, after it obtains an IP address. Seems to be for confirming time (?)
 
-***Example HTTP Request sent from STORM to gettimeinfo2
+_**Example HTTP Request sent from STORM to gettimeinfo2**_
 
 POST /devc/gettimeinfo2/ HTTP/1.1
 Host:bskybackend.bloomsky.com
@@ -21,7 +21,7 @@ Cache-Control:no-cache
 {"DeviceID":"40ed98cfd660","TS":1472189440}
 
 
-***Example HTTP Response sent from bskybackend.bloomsky.com to STORM (for the request example sent above)
+_**Example HTTP Response sent from bskybackend.bloomsky.com to STORM (for the request example sent above)**_
 HTTP/1.1 200 OK
 Allow: POST, OPTIONS
 Content-Type: application/json
