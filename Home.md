@@ -1,0 +1,1 @@
+This is a project to recreate BloomSky cloud services on the local area network.  In the event that BloomSky's web services become unavailable for an extended period this will allow a BloomSky SKY and STORM weather station to be used
