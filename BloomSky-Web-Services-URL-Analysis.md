@@ -42,7 +42,7 @@ Connection: Close<br>
 * Content-Type: application/json
 * Parameters : 
 > 1.  Type - unknown integer (set to 1 for STORM)
-> 1.  DeviceID1 - unknown six digit integer, not clear what is used for and why needed given DeviceID2 / DeviceID.  Need to check if it changes
+> 1.  DeviceID1 - unknown six digit integer, not clear what is used for and why needed given DeviceID2 / DeviceID.  Maybe the STORM device and the STORM basestation have there own IDs???
 > 1.  DeviceID2 - BloomskyID (same as DeviceID other URLs)
 > 1.  VERSION1 - a version number - purpose unknown (assume it is firmware related?)
 > 1.  VERSION2 - a version number - purpose unknown (assume it is firmware related?)
