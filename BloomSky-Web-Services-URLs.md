@@ -11,8 +11,8 @@ URL: http://bskybackend.bloomsky.com/devc/gettimeinfo2/
 
 _**Example HTTP Request sent from STORM to gettimeinfo2**_
 
-POST /devc/gettimeinfo2/ HTTP/1.1
-Host:bskybackend.bloomsky.com
+POST /devc/gettimeinfo2/ HTTP/1.1<p>
+Host:bskybackend.bloomsky.com<p>
 Content-Type:application/json;charset=utf8
 Content-Length:43
 Connection:close
