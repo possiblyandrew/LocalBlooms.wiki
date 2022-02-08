@@ -42,11 +42,11 @@ Connection: Close<br>
 * Content-Type: application/json
 * Parameters : 
 > 1.  Type - unknown integer (set to 1 for STORM)
-> 1.  DeviceID1 - unknown integer
-> 1.  DeviceID - BloomskyID (same as for other URLs)
-> 1.  VERSION1 - a version number - purpose unknown (assume firmware related?)
-> 1.  VERSION2 - a version number - purpose unknown (assume firmware related?)
-> 1.  VERSION3 - a version number - purpose unknown (assume firmware related?)
+> 1.  DeviceID1 - unknown six digit integer, not clear what is used for and why needed given DeviceID2 / DeviceID.  Need to check if it changes
+> 1.  DeviceID2 - BloomskyID (same as DeviceID other URLs)
+> 1.  VERSION1 - a version number - purpose unknown (assume it is firmware related?)
+> 1.  VERSION2 - a version number - purpose unknown (assume it is firmware related?)
+> 1.  VERSION3 - a version number - purpose unknown (assume it is firmware related?)
 > 1.  TS - Current unix epoch timestamp
 > 1.  Rain - integer (to confirm its inches per hour etc)
 > 1.  WindSpeed - integer
@@ -57,7 +57,7 @@ Connection: Close<br>
 > 1.  DebugInfo - string, unclear on purpose or value meanings - example "0-73"
 
 * Response : application/json with three values ResponseValue (100 seems normal), RemoteMessage (seems normal), and TS
-* Purpose: Called regularly by Bloomsky (approx every 30 seconds based on a small sample).  Does the actual data upload for the Storm to BloomSky.  Looks too potential check software versions and provide debug information as well<br>
+* Purpose: Called regularly by Bloomsky (approximately every 30 seconds based on a small sample).  Does the actual data upload for the Storm to BloomSky.  Looks to potentially check software versions and provide debug information as well<br>
 
 _**Example HTTP Request sent from STORM to uploadstormdata3**_<br>
 <br>
